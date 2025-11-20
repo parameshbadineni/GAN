@@ -1,3 +1,8 @@
+# The code will:
+#Download the MNIST dataset automatically
+#Train for 30 epochs (you can adjust this)
+#Display 16 generated digit images at the end
+
 import torch
 import torch.nn as nn
 import torch.optim as optim
